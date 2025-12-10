@@ -1,0 +1,58 @@
+
+:root {
+    --min-viewport: 38rem;
+    --max-viewport: 87.5rem;
+    
+    --viewport-span: calc(var(--max-viewport) - var(--min-viewport));
+}
+
+h4 {
+    font-size: clamp(
+        1.250rem, 
+        calc(1.250rem + 0.083vw), 
+        1.333rem
+    );
+}
+
+h3 {
+    font-size: clamp(
+        1.563rem, 
+        calc(1.563rem + 0.435vw),
+        1.777rem
+    );
+}
+
+h2 {
+    font-size: clamp(
+        1.953rem, 
+        calc(1.953rem + 0.825vw),
+        2.369rem
+    );
+}
+
+h1 {
+    font-size: clamp(
+        2.441rem, 
+        calc(2.441rem + 1.455vw), 
+        3.157rem
+    );
+}
+
+body {
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+@media (max-width: 38rem) {
+    h1 { font-size: 2.441rem; }
+    h2 { font-size: 1.953rem; }
+    h3 { font-size: 1.563rem; }
+    h4 { font-size: 1.250rem; }
+}
+
+@media (min-width: 87.5rem) {
+    h1 { font-size: 3.157rem; }
+    h2 { font-size: 2.369rem; }
+    h3 { font-size: 1.777rem; }
+    h4 { font-size: 1.333rem; }
+}
